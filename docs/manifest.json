@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "REMI",
+  "short_name": "REMI",
+  "description": "Your tasks, notes, calendar and household plans in one place",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f4f6",
+  "theme_color": "#f2f4f6",
+  "icons": [
+    {"src": "icons/remi-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/remi-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

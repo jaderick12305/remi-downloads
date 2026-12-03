@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="/remi-downloads/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="REMI is an offline-first planner for your tasks, notes, calendar and household">
+  <meta name="theme-color" content="#f2f4f6">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/remi-180.png">
+  <link rel="icon" href="icons/remi-192.png" type="image/png">
+  <title>REMI</title>
+  <style>
+    html { background: #f2f4f6; color: #1d2625; font: 16px system-ui, sans-serif; }
+    .launch { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 1rem; }
+    .launch img { border-radius: 1rem; }
+    .launch strong { font-size: 1.35rem; letter-spacing: .08em; }
+  </style>
+</head>
+<body>
+  <div class="launch" id="remi-launch" role="status" aria-label="Opening REMI">
+    <img src="icons/remi-192.png" alt="" width="68" height="68">
+    <strong>REMI</strong>
+  </div>
+  <noscript>This organizer needs JavaScript to open and store your plans</noscript>
+  <script src="flutter_bootstrap.js" async></script>
+  <script src="offline.js" defer></script>
+</body>
+</html>
