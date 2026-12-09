@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>REMI privacy policy</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.6; color: #1c2126; background: #f6f7f8; }
+    h1 { font-size: 1.8rem; margin-bottom: 0; }
+    h2 { font-size: 1.15rem; margin-top: 2rem; }
+    .muted { color: #5e6672; }
+    a { color: #1f6b54; }
+    li { margin: .3rem 0; }
+  </style>
+</head>
+<body>
+  <h1>REMI privacy policy</h1>
+  <p class="muted">Last updated: December 9, 2026</p>
+
+  <p>REMI is a personal household planner for tasks, notes, calendar, routines, meals, shopping, chores, money and saved
+    account logins. This policy explains what REMI stores, what leaves your device, and how REMI uses your Google
+    account if you choose to sign in.</p>
+
+  <h2>What is stored, and where</h2>
+  <ul>
+    <li>Your records are stored on your device (on the web, in your browser's site storage). On Android and iPhone the
+      database is encrypted with a key kept in the device's secure storage.</li>
+    <li><strong>Accounts</strong> (saved logins, passwords and PINs) are encrypted with AES-256 using a key made from your
+      own Accounts password. REMI cannot read them without that password and cannot recover a forgotten one.</li>
+    <li><strong>App lock</strong> can use your phone's own screen lock (REMI never receives your PIN or fingerprint) or a
+      REMI password, of which only a salted, scrambled copy is kept on that device.</li>
+  </ul>
+
+  <h2>Google sign-in and sync (optional)</h2>
+  <p>If you choose <em>Continue with Gmail</em>, REMI asks Google for:</p>
+  <ul>
+    <li>your basic profile (name, email address and picture), to show which Google account is connected; and</li>
+    <li>access to <strong>REMI's own hidden app folder in your Google Drive</strong> (the <code>drive.appdata</code>
+      permission). REMI cannot see, open or change any of your other Drive files, photos or emails.</li>
+  </ul>
+  <p>REMI uses this only to keep your REMI data the same on your devices. It saves one file in that hidden folder. The
+    file is <strong>encrypted on your device</strong> with a sync passphrase you choose before it is uploaded, so neither
+    Google nor anyone else can read its contents. Accounts logins stay encrypted with your Accounts password inside it,
+    and you can choose not to sync Accounts at all.</p>
+  <p>REMI has no servers of its own. Your Google data is sent only between your device and Google. It is not sold, not
+    shared with anyone, not used for advertising, and not used to train AI models. REMI's use of information received
+    from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    including the Limited Use requirements.</p>
+
+  <h2>Other things that leave your device, only if you choose</h2>
+  <ul>
+    <li><strong>Backups:</strong> a backup file goes only where you save or share it. It can be locked with a password.</li>
+    <li><strong>Phone calendars:</strong> REMI reads calendars already on your phone, and can copy titles and due times of
+      dated tasks into a calendar you pick.</li>
+    <li><strong>Update check (Android):</strong> REMI asks GitHub for the latest public release. No personal information
+      is sent.</li>
+  </ul>
+
+  <h2>Analytics and ads</h2>
+  <p>REMI has no ads, analytics, tracking or crash-reporting services.</p>
+
+  <h2>Removing your data</h2>
+  <ul>
+    <li><strong>Settings → Google account &amp; sync → Remove Google account</strong> disconnects Google and can delete
+      REMI's synced file from your Google Drive. You can also remove REMI's access at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li><strong>Settings → App lock → Delete all data</strong> erases REMI's records on that device. Uninstalling REMI
+      (or clearing the site's data on the web) also removes them.</li>
+    <li>Backup files you saved are yours to delete.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>REMI is designed for adults managing a household.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: see the <a href="https://github.com/jaderick12305/remi-downloads">REMI download page</a>.</p>
+</body>
+</html>
