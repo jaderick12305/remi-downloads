@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "4.9.3",
+          "buildVersion": "330",
+          "date": "2026-12-10",
+          "localizedDescription": "Linking two devices fixed. Faster sync. Alarms ring with the REMI tone you chose (iOS 26 and later). Redesigned Due now window and a smoother tutorial.",
+          "downloadURL": "https://github.com/jaderick12305/remi-downloads/releases/download/ios-v4.9.3/REMI-4.9.3.ipa",
+          "size": 14510241,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "4.9.2",
           "buildVersion": "329",
           "date": "2026-12-10",
