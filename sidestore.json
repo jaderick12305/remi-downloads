@@ -1,0 +1,43 @@
+{
+  "name": "REMI",
+  "subtitle": "Your day, your home and your family, planned in one place",
+  "description": "REMI for iPhone, with new versions as they come out.",
+  "iconURL": "https://jaderick12305.github.io/remi-downloads/icons/remi-512.png",
+  "website": "https://jaderick12305.github.io/remi-downloads/",
+  "tintColor": "#356859",
+  "apps": [
+    {
+      "name": "REMI",
+      "bundleIdentifier": "com.gonatice.homerhythmapp",
+      "developerName": "REMI",
+      "subtitle": "A calm planner for the whole household",
+      "localizedDescription": "Tasks, calendar, notes, routines, meals, shopping, home care, supplies and money in one place.\n\nYour records stay on your iPhone, encrypted. Sign in with Google only if you want them on your other devices too.",
+      "iconURL": "https://jaderick12305.github.io/remi-downloads/icons/remi-512.png",
+      "tintColor": "#356859",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "4.9.2",
+          "buildVersion": "329",
+          "date": "2026-12-10",
+          "localizedDescription": "A theme you try without saving no longer follows you to other tabs. Pages stay clear of the camera area on sideways and foldable iPhones.",
+          "downloadURL": "https://github.com/jaderick12305/remi-downloads/releases/download/ios-v4.9.2/REMI-4.9.2.ipa",
+          "size": 13871092,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "REMI rings your alarm reminders like the Clock app, even when the iPhone is on silent.",
+          "NSCalendarsFullAccessUsageDescription": "REMI reads events from the calendars you choose. It does not change events on your device.",
+          "NSCalendarsUsageDescription": "REMI reads events from the calendars you choose to show in your planner.",
+          "NSCameraUsageDescription": "Take a photo to attach to a REMI note.",
+          "NSFaceIDUsageDescription": "REMI uses Face ID to unlock the app when App lock is on.",
+          "NSPhotoLibraryUsageDescription": "Choose a photo to attach to a REMI note."
+        }
+      }
+    }
+  ],
+  "news": []
+}
