@@ -56,6 +56,20 @@
       return Notification.requestPermission();
     },
 
+    /** A reminder while REMI is open behind another window. In front, REMI shows it itself. */
+    async notify(title, body, tag, data, sticky) {
+      try {
+        if (!('Notification' in window) || Notification.permission !== 'granted') return;
+        if (document.visibilityState === 'visible' && document.hasFocus()) return;
+        const icon = new URL('icons/remi-192.png', document.baseURI).href;
+        const reg = await registration();
+        // The same tag as the reminder server, so a reminder never shows twice.
+        await reg.showNotification(title, { body, tag, icon, badge: icon, requireInteraction: sticky, data: { target: data } });
+      } catch (error) {
+        console.warn('REMI could not show a reminder', error);
+      }
+    },
+
     async subscribe(vapidPublicKey) {
       const reg = await registration();
       let subscription = await reg.pushManager.getSubscription();
