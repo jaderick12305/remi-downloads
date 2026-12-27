@@ -1,4 +1,4 @@
-const BUILD_REVISION = "1a6e354fa79bd004c74e";
+const BUILD_REVISION = "d31b199c4cd134b5c4c7";
 const APP_FILES = ["assets/AssetManifest.bin", "assets/AssetManifest.bin.json", "assets/assets/fonts/AtkinsonHyperlegible_400Regular.ttf", "assets/assets/fonts/AtkinsonHyperlegible_700Bold.ttf", "assets/assets/fonts/Lato_400Regular.ttf", "assets/assets/fonts/Lato_700Bold.ttf", "assets/assets/fonts/Lora_500Medium.ttf", "assets/assets/fonts/Lora_600SemiBold.ttf", "assets/assets/icon/icon.png", "assets/assets/icon/orbit.png", "assets/assets/icon/signal.png", "assets/assets/sounds/daystead_dawn.wav", "assets/assets/sounds/daystead_keys.wav", "assets/assets/sounds/daystead_melody.wav", "assets/FontManifest.json", "assets/fonts/fallback/Roboto-Regular.ttf", "assets/fonts/MaterialIcons-Regular.otf", "assets/NOTICES", "assets/shaders/ink_sparkle.frag", "assets/shaders/stretch_effect.frag", "canvaskit/canvaskit.js", "canvaskit/canvaskit.wasm", "drift_worker.js", "flutter.js", "flutter_bootstrap.js", "icons/remi-180.png", "icons/remi-192.png", "icons/remi-512.png", "index.html", "main.dart.js", "manifest.json", "offline.js", "privacy.html", "remi-alarm.js", "remi-install.js", "remi-lock.js", "remi-push.js", "sqlite3.wasm", "version.json"];
 
 const CACHE_PREFIX = 'remi-offline-';
@@ -19,6 +19,15 @@ self.addEventListener('activate', (event) => {
       if (key.startsWith(CACHE_PREFIX) && key !== CACHE) await caches.delete(key);
     }
     await self.clients.claim();
+  })());
+});
+
+// Sent by offline.js while the page starts.
+self.addEventListener('message', (event) => {
+  if (event.data?.type !== 'remi-update') return;
+  event.waitUntil((async () => {
+    const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    if (windows.filter((client) => client.url.startsWith(self.registration.scope)).length <= 1) await self.skipWaiting();
   })());
 });
 
